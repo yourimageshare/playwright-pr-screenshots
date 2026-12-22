@@ -1,5 +1,5 @@
 name: Playwright and Cypress failure screenshots in PR comments
-description: Posts Playwright or Cypress failure screenshots and visual diffs as images in a pull request comment, hosted free on YourImageShare.
+description: Posts Playwright or Cypress failure screenshots and visual diffs as images in a pull request comment, via YourImageShare.
 author: YourImageShare
 branding:
   icon: image
